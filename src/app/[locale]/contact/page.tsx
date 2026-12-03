@@ -57,7 +57,11 @@ export default async function ContactPage({ params }: Props) {
         <div className="grid gap-5 lg:col-span-6">
           <p className="label">{c.label}</p>
           <h1 className="text-5xl sm:text-6xl lg:text-7xl">{c.title}</h1>
-          <p className="max-w-[52ch] text-[17px] text-muted">{c.lead}</p>
+          <div className="grid max-w-[52ch] gap-3 text-muted">
+            {c.lead.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
         </div>
         <div className="relative aspect-[4/3] overflow-hidden rounded-card lg:col-span-6">
           <Image src={PHOTO.src} alt="" fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />

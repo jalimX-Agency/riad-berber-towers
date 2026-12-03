@@ -7,9 +7,9 @@ const de: GuideCopy = {
       "Unser Führer zu Imlil im Hohen Atlas: beste Reisezeit, Anreise von Marrakesch, Dörfer und Pässe im Tal, Besteigung des Toubkal und praktische Tipps aus einem familiengeführten Gästehaus im Dorf.",
   },
   hero: {
-    label: "Imlil-Reiseführer",
-    title: "Imlil, am Fuß des Toubkal",
-    lead: "Ein Bergdorf mit Walnussbäumen, Terrassenfeldern und Maultierpfaden, 64 km von Marrakesch entfernt und Ausgangspunkt für den höchsten Gipfel Nordafrikas. Das ist unser Tal, und das erzählen wir unseren Gästen darüber.",
+    label: "Imlil-Guide",
+    title: "Imlil, am Fuße des Toubkal",
+    lead: ["Mitten im Hohen Atlas, rund 64 km von Marrakesch entfernt, liegt Imlil: ein traditionelles Bergdorf, umgeben von Walnusshainen, Terrassenfeldern, Berbersiedlungen und gewundenen Maultierpfaden.","Als Tor zum Toubkal, dem höchsten Gipfel Nordafrikas, ist Imlil der ideale Ausgangspunkt, um die spektakulären Landschaften, die Bergwege und das reiche kulturelle Erbe des Hohen Atlas zu entdecken.","Es ist mehr als nur unser Zuhause. Es ist das Tal, das wir kennen, die Berge, die wir erkunden, und die Lebensweise, die wir mit Stolz mit unseren Gästen teilen."],
     alt: "Das Tal von Imlil im Herbst mit goldenen Pappeln, grünen Feldern und dem verschneiten Atlas",
   },
   facts: [
@@ -20,13 +20,10 @@ const de: GuideCopy = {
   ],
   toc: "In diesem Führer",
   about: {
-    label: "Das Dorf",
-    title: "Ein Berbertal im Hohen Atlas",
-    paras: [
-      "Imlil liegt am Ende des Tals der Aït Mizane, dort wo die Straße aus Marrakesch aufhört und die Maultierpfade beginnen. Ringsum ziehen sich Weiler der Amazigh (Berber) aus Stein und Lehm die Hänge hinauf, über Terrassen mit Walnuss-, Apfel- und Kirschbäumen, bewässert durch Kanäle, die die Familien seit Generationen pflegen.",
-      "Die Sprache des Tals ist Taschelhit, die Amazigh-Sprache des Hohen Atlas, daneben Arabisch; wer mit Besuchern arbeitet, spricht meist Französisch und Englisch. Das Leben folgt noch den Jahreszeiten: Im Frühling blühen die Obstgärten, im Herbst werden die Walnüsse geerntet, und Maultiere tragen, was keine Straße erreicht.",
-      "Das Dorf ist das Tor zum Toubkal-Nationalpark und der wichtigste Ausgangspunkt für die Besteigung des Djebel Toubkal. Doch man muss keinen Gipfel erreichen, um es zu lieben: Kurze Wege führen in alle Richtungen zu Dörfern, Pässen und Wasserfällen, und die Abende sind still unter einem Himmel voller Sterne.",
-    ],
+    label: "Ein Berbertal im Hohen Atlas",
+    short: "Das Dorf",
+    title: "Entdecken Sie die Traditionen, Landschaften und den zeitlosen Charme von Imlil",
+    paras: ["Am oberen Ende des Aït-Mizane-Tals liegt Imlil, ein traditionelles amazighisches (berberisches) Bergdorf, wo die Straße aus Marrakesch in alte Maultierwege und gewundene Bergpfade übergeht. Umgeben von eindrucksvollen Gipfeln, Weilern aus Stein und fruchtbaren Terrassen gewährt das Tal Einblick in das ursprüngliche Leben des Hohen Atlas.","An den Hängen fügen sich die traditionellen Dörfer harmonisch in die Landschaft, über Gärten mit Walnuss-, Apfel- und Kirschbäumen. Gespeist von alten Bewässerungskanälen, die die Familien pflegen, zeugen diese Terrassen von über Generationen gewachsenem Wissen und einer tiefen Verbundenheit mit dem Land.","Taschelhit, die Amazigh-Sprache des Hohen Atlas, wird neben Arabisch im ganzen Tal gesprochen. Viele Menschen, die im Tourismus und Gastgewerbe arbeiten, sprechen auch Französisch und Englisch, damit sich Besucher willkommen und wie zu Hause fühlen.","Das Leben in Imlil folgt dem Rhythmus der Jahreszeiten. Der Frühling bringt die Obstgärten zum Blühen, der Herbst ist Zeit der Walnussernte, und Maultiere sind im Dorfalltag weiterhin unverzichtbar: Sie tragen Vorräte auf Wegen, die kein Fahrzeug erreicht.","Heute ist Imlil vor allem als Tor zum Toubkal-Nationalpark und als Ausgangspunkt zum Toubkal bekannt, dem höchsten Berg Nordafrikas. Doch das Tal bietet weit mehr als das Bergsteigen. Schöne Wanderwege führen zu traditionellen Dörfern, Pässen, Wasserfällen und großartigen Aussichtspunkten, und an ruhigen Abenden zeigt sich der Atlas unter einem Himmel voller Sterne.","Ob Sie wegen Abenteuer, Natur, Kultur oder einfach für einen Tempowechsel kommen: Imlil lädt Sie ein, langsamer zu werden, zu entdecken und den ursprünglichen Geist des Hohen Atlas zu erleben."],
     alt: "Ein Dorf im Hohen Atlas am Hang über herbstlich gefärbten Bäumen, mit Wanderern und einem Maultier auf dem Weg",
   },
   when: {
@@ -42,14 +39,17 @@ const de: GuideCopy = {
     },
   },
   getting: {
-    label: "Anreise",
-    title: "Von Marrakesch nach Imlil",
+    label: "Anreise nach Imlil",
+    short: "Anreise",
+    title: "Ihre Reise ins Herz des Hohen Atlas",
     steps: [
       { name: "Marrakesch", meta: "0 km", text: "Verlassen Sie die Stadt nach Süden über Tahannaout in Richtung Asni." },
       { name: "Asni", meta: "47 km", text: "Der Marktort des Tals mit seinem Wochenmarkt. Die Straße beginnt zu steigen." },
       { name: "Imlil", meta: "64 km · ca. 1 Std. 30", text: "Die Straße endet im Dorfzentrum, wenige Schritte von unserer Tür." },
     ],
-    note: "Mit dem Auto dauert die Fahrt etwa anderthalb Stunden. Grands Taxis fahren von Marrakesch nach Asni oder direkt nach Imlil, als Sammel- oder Privattaxi; ab Asni fahren Sammeltaxis und Kleinbusse die letzten 17 km. Die Preise schwanken, vereinbaren Sie den Fahrpreis vor der Abfahrt.",
+    paras: ["Imlil liegt rund 64 km von Marrakesch entfernt und ist mit dem Auto in etwa 1 Stunde 30 Minuten über eine reizvolle Bergstraße durch die Ausläufer des Hohen Atlas erreichbar.","Individualreisende nehmen Grands Taxis von Marrakesch nach Asni und, je nach Verfügbarkeit, direkt nach Imlil. Ab Asni fahren Sammeltaxis und Minibusse die letzten 17 km ins Dorf. Die Preise können variieren, daher empfehlen wir, den Fahrpreis vor der Abfahrt zu vereinbaren."],
+    transfers: {"title":"Privattransfers","paras":["Für eine bequemere Anreise organisiert das Riad Berber Towers einen Privattransfer direkt vom Flughafen Marrakesch-Menara, von Ihrem Hotel oder Riad nach Imlil.","Sie kommen aus einem anderen Ort in Marokko? Auf Anfrage organisieren wir auch Privattransfers aus anderen Städten.","Lehnen Sie sich zurück, genießen Sie die schöne Berglandschaft und überlassen Sie uns Ihre Fahrt in den Atlas."]},
+    
     whatsapp: "Fragen Sie uns nach dem Weg",
     whatsappMessage: "Hallo, ich hätte gern eine Wegbeschreibung zum Riad Berber Towers in Imlil.",
   },
@@ -68,21 +68,19 @@ const de: GuideCopy = {
     },
   },
   toubkal: {
-    label: "Den Toubkal besteigen",
-    title: "Der Gipfel Nordafrikas",
-    paras: [
-      "Der Djebel Toubkal (4.167 m) ist im Sommer technisch einfach, aber ein echter Berg: Der Aufstieg dauert meist zwei Tage ab Imlil, über Aroumd und Sidi Chamharouch zur Hütte auf etwa 3.207 m, dann der Gipfel im Morgengrauen und der lange Abstieg ins Dorf.",
-      "Seit 2019 ist für die Besteigung des Toubkal ein zertifizierter Bergführer Pflicht. Guides lassen sich in Imlil buchen, und wir beraten Sie gern. Von Dezember bis April liegen die oberen Hänge unter Schnee und Eis: Steigeisen, Pickel und Erfahrung sind nötig.",
-      "Nehmen Sie sich Zeit zur Akklimatisierung: Ein oder zwei Nächte in Imlil und vorher eine Tageswanderung machen den Gipfel deutlich angenehmer.",
-    ],
+    label: "Besteigung des Toubkal",
+    short: "Den Toubkal besteigen",
+    title: "Auf den Gipfel Nordafrikas",
+    paras: ["Mit 4.167 Metern ist der Toubkal der höchste Gipfel Nordafrikas und eines der lohnendsten Bergabenteuer Marokkos. Mitten im Hohen Atlas bietet sein Gipfel spektakuläre Rundblicke auf die umliegenden Bergketten.","Der klassische Aufstieg dauert meist zwei Tage: Er beginnt in Imlil und führt durch das traditionelle Dorf Aroumd und vorbei an der heiligen Stätte Sidi Chamharouch zur Berghütte auf rund 3.207 Metern. Ein früher Aufbruch am Morgen führt zum Gipfel, danach folgt der lange Abstieg zurück nach Imlil.","Auch wenn der Aufstieg im Sommer normalerweise keine Klettertechnik verlangt, bleibt der Toubkal eine ernsthafte Hochgebirgstour. Ein zertifizierter einheimischer Bergführer ist vorgeschrieben; gute Kondition, passende Ausrüstung und Kenntnis der Bergbedingungen sind unerlässlich.","Von Dezember bis April sind die oberen Hänge meist von Schnee und Eis bedeckt. Winterbesteigungen erfordern zusätzliche Ausrüstung, darunter Steigeisen und Eispickel, sowie entsprechende Erfahrung und Führung."],
+    acclimatise: {"title":"Nehmen Sie sich Zeit zur Akklimatisation","text":"Wir empfehlen, vor dem Gipfelversuch ein oder zwei Nächte in Imlil zu verbringen. Eine ruhige Akklimatisationswanderung durch die Dörfer und Bergpfade der Umgebung bereitet den Körper bestens vor, lässt Sie das Tal entdecken und das Erlebnis entspannter genießen."},
     facts: [
       { value: "2 Tage", label: "Klassischer Aufstieg ab Imlil" },
       { value: "3.207 m", label: "Hütte unterhalb des Gipfels" },
       { value: "Guide", label: "Pflicht seit 2019" },
     ],
   },
-  partner: {"text":"Unsere Partneragentur Toubkal Peaks organisiert die Toubkal-Besteigung mit zertifizierten einheimischen Guides ab Imlil.","cta":"Toubkal-Treks auf toubkal-peaks.com"},
-  transfer: "Wir bieten auch einen privaten Transfer ab Marrakesch (Flughafen, Hotel oder Riad) bis zum Haus an; aus anderen Städten schreiben Sie uns.",
+  partner: {"title":"Ihr Toubkal-Abenteuer","paras":["Unser Schwesterunternehmen Toubkal Peaks Travel ist auf private Toubkal-Trekkings und Bergabenteuer im Hohen Atlas spezialisiert, begleitet von erfahrenen, zertifizierten einheimischen Guides.","Das Team mit Sitz in Imlil organisiert Ihr gesamtes Erlebnis: Bergführer, Unterkunft, Verpflegung, Transport und Trekking-Logistik."],"cta":"Entdecken Sie unsere Toubkal-Trekkingprogramme auf:"},
+  
   practical: {
     label: "Praktische Tipps",
     title: "Gut zu wissen vor der Anreise",

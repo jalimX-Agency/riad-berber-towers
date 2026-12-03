@@ -40,7 +40,10 @@
     },
     "intro": {
       "label": "Das Haus",
-      "text": "Riad Berber Towers erhebt sich drei Stockwerke über dem Dorf, gebaut mit dem Handwerk des Hohen Atlas: Wände aus Tadelakt, Böden aus Zellige, von Hand geschnitzte Holzdecken. Der Weg zum Toubkal beginnt direkt vor unserer Tür.",
+      "title": "Ein Zuhause, inspiriert vom Hohen Atlas",
+      "text": "Auf drei Etagen im Herzen von Imlil feiert das Riad Berber Towers das reiche architektonische Erbe und die Handwerkskunst des Hohen Atlas. Traditionelle Tadelakt-Wände, kunstvoll gefertigte Zellige-Fliesen und handgeschnitzte Holzdecken schaffen eine Atmosphäre, in der marokkanische Kunstfertigkeit auf Bergkomfort trifft.",
+      "text2": "Gestaltet im Geist der umliegenden Berberdörfer, bietet unser Riad einen friedlichen Rückzugsort mit schönen Bergblicken und einer warmen, authentischen Atmosphäre.",
+      "text3": "Nur wenige Schritte von den Bergpfaden entfernt ist das Riad Berber Towers ein idealer Ausgangspunkt, um Imlil zu entdecken, den Hohen Atlas zu erkunden und den Weg zum Toubkal zu erleben.",
       "facts": {
         "altitude": {
           "value": "1.740 m",
@@ -68,8 +71,9 @@
       "stages": {
         "ground": {
           "label": "Erdgeschoss",
-          "title": "Das Brunnengeschoss",
-          "text": "Die Rezeption, der Salon rund um den Zellige-Brunnen und zwei Zimmer mit Blick auf den Garten und das Dorf."
+          "eyebrow": "Die Brunnenetage",
+          "title": "Ein herzlicher Empfang im Herzen des Riads",
+          "text": "Im Erdgeschoss erwarten Sie unsere Rezeption und ein charmanter traditioneller Salon rund um einen schönen Zellige-Brunnen. Zwei einladende Zimmer vervollständigen diese Etage, jedes mit Blick auf Garten und Dorf – eine ruhige Verbindung zwischen dem Komfort des Riads und dem Charme von Imlil."
         },
         "first": {
           "label": "Erster Stock",
@@ -193,9 +197,11 @@
     "home": "Zurück zur Startseite"
   },
   "rooms": {
-    "eyebrow": "Sieben Zimmer · Frühstück inklusive",
+    "eyebrow": "Sieben einzigartige Zimmer · Frühstück inklusive",
     "title": "Zimmer & Suiten",
-    "intro": "Sieben Zimmer auf drei Stockwerken, alle von Hand gebaut mit Tadelakt, Zellige und geschnitztem Holz. Jede Nacht beinhaltet Frühstück auf der Dachterrasse, Fußbodenheizung und WLAN.",
+    "intro": "Entdecken Sie sieben individuell gestaltete Zimmer und Suiten, liebevoll eingerichtet auf drei Stockwerken. Jeder Raum spiegelt die Schönheit traditioneller marokkanischer Handwerkskunst wider und verbindet von Hand veredelten Tadelakt, kunstvolle Zellige-Fliesen und wunderschön geschnitztes Holz.",
+    "introMorning": "Wachen Sie in frischer Bergluft auf und genießen Sie ein köstliches Frühstück, umgeben von atemberaubenden Ausblicken auf den Hohen Atlas.",
+    "introIncluded": "Jeder Aufenthalt beinhaltet Frühstück, Fußbodenheizung und kostenloses WLAN: Komfort, Wärme und ein ruhiger Rückzugsort im Herzen von Imlil.",
     "all": "Alle",
     "floor": {
       "0": "Erdgeschoss",

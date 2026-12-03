@@ -9,9 +9,9 @@ const fr: ActivitiesCopy = {
       "Randonnées guidées au Tizi Mzik, à Sidi Chamharouch et dans la forêt de Tidli, VTT dans le Haut Atlas et cours de cuisine marocaine, au départ de Riad Berber Towers à Imlil.",
   },
   hero: {
-    label: "Activités",
-    title: "Des journées dans le Haut Atlas",
-    lead: "Entouré de sommets, de villages berbères, de vallées verdoyantes et de forêts, Imlil est le point de départ idéal pour découvrir le Haut Atlas. Chaque sortie commence à notre porte, avec des guides locaux expérimentés, pour toutes les envies et tous les niveaux.",
+    label: "Journées dans le Haut Atlas",
+    title: "Découvrez la montagne, vivez à la manière berbère",
+    lead: ["Entouré de sommets majestueux, de villages berbères traditionnels, de vallées verdoyantes et de belles forêts, Imlil est le point de départ idéal pour explorer le Haut Atlas.","Des promenades tranquilles entre les villages aux belles randonnées et aux aventures exigeantes en montagne, chaque expérience commence à notre porte. Découvrez la région avec des guides locaux expérimentés qui en connaissent les sentiers, les traditions et les paysages, avec des activités adaptées à différentes envies et conditions physiques.","Que vous cherchiez une parenthèse paisible ou une aventure inoubliable en montagne, le Haut Atlas réserve quelque chose de particulier en toute saison."],
     alt: "Riad Berber Towers parmi les noyers, avec la vallée d’Imlil et le massif du Toubkal en arrière-plan",
     jumpCooking: "Cours de cuisine",
     jumpOutings: "Randonnées et VTT",

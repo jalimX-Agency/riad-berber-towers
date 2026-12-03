@@ -9,9 +9,9 @@ const en: ActivitiesCopy = {
       "Guided hikes to Tizi Mzik, Sidi Chamharouch and the Tidli forest, mountain biking in the High Atlas and a Moroccan cooking class, all starting from Riad Berber Towers in Imlil.",
   },
   hero: {
-    label: "Activities",
-    title: "Days in the High Atlas",
-    lead: "Surrounded by mountain peaks, Berber villages, green valleys and woodland, Imlil is the perfect starting point for the High Atlas. Every outing starts at our door, with experienced local guides, for every interest and fitness level.",
+    label: "Days in the High Atlas",
+    title: "Discover the mountains, experience the Berber way of life",
+    lead: ["Surrounded by majestic mountain peaks, traditional Berber villages, lush valleys and beautiful woodland, Imlil is the perfect base from which to explore the High Atlas Mountains.","From gentle village walks and scenic hikes to challenging mountain adventures, every experience begins at our doorstep. Discover the region alongside experienced local guides who know its trails, traditions and landscapes, with activities suited to different interests and levels of fitness.","Whether you are looking for a peaceful escape or an unforgettable mountain adventure, the High Atlas offers something special in every season."],
     alt: "Riad Berber Towers among the walnut trees, with the Imlil valley and the Toubkal massif behind",
     jumpCooking: "Cooking class",
     jumpOutings: "Hikes and biking",

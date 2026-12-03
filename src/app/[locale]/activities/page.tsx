@@ -76,8 +76,12 @@ export default async function ActivitiesPage({ params }: Props) {
       <section className="container-site grid gap-8 pb-12 pt-8 md:pt-12 lg:grid-cols-12 lg:items-end lg:gap-10 lg:pb-20">
         <div className="grid gap-5 lg:col-span-5">
           <p className="label">{c.hero.label}</p>
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl">{c.hero.title}</h1>
-          <p className="max-w-[52ch] text-[17px] text-muted">{c.hero.lead}</p>
+          <h1 className="text-4xl sm:text-5xl">{c.hero.title}</h1>
+          <div className="grid max-w-[52ch] gap-3 text-muted">
+            {c.hero.lead.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
           <nav aria-label={c.hero.label} className="flex flex-wrap gap-2 pt-1">
             <a href="#cooking" className="btn-outline px-5 py-2.5">{c.hero.jumpCooking}</a>
             <a href="#outings" className="btn-outline px-5 py-2.5">{c.hero.jumpOutings}</a>
@@ -280,7 +284,7 @@ export default async function ActivitiesPage({ params }: Props) {
             <h2 className="text-4xl">{c.contact.title}</h2>
             <p className="text-snow/70">{c.contact.text}</p>
             <div className="flex flex-wrap gap-3 pt-1">
-              <a href={wa(c.hero.title)} target="_blank" rel="noopener noreferrer" className="btn-primary bg-snow text-ink hover:bg-ochre">
+              <a href={wa(c.hero.label)} target="_blank" rel="noopener noreferrer" className="btn-primary bg-snow text-ink hover:bg-ochre">
                 <WhatsAppIcon className="h-4 w-4" />
                 {c.contact.whatsapp}
               </a>

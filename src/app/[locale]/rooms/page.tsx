@@ -63,9 +63,14 @@ export default async function RoomsPage({ params, searchParams }: Props) {
     <>
       <section className="container-site grid gap-6 pb-6 pt-8 md:pt-12">
         <div className="grid gap-2">
+          <p className="font-display text-xl italic text-earth" lang="en">Breathe the Atlas</p>
           <p className="label">{t("eyebrow")}</p>
           <h1 className="text-4xl sm:text-5xl">{t("title")}</h1>
-          <p className="max-w-[70ch] text-muted">{t("intro")}</p>
+          <div className="grid max-w-[70ch] gap-3 text-muted">
+            <p>{t("intro")}</p>
+            <p>{t("introMorning")}</p>
+            <p>{t("introIncluded")}</p>
+          </div>
         </div>
         <div id="search" className="scroll-mt-28">
           <SearchBar

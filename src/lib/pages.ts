@@ -14,7 +14,8 @@ export type PagesCopy = {
     label: string;
     /** headline in two parts, a small photo sits between them */
     title: [string, string];
-    lead: string;
+    subtitle: string;
+    lead: string[];
     facts: string[];
     /** from the owner (old site): land bought 2014, opened 2025 */
     decade: { label: string; title: string; text: string; from: string; to: string; sign: string };
@@ -27,7 +28,7 @@ export type PagesCopy = {
     meta: Meta;
     label: string;
     title: string;
-    lead: string;
+    lead: string[];
     whatsapp: { title: string; text: string; button: string; message: string };
     phone: string;
     email: { title: string; text: string };

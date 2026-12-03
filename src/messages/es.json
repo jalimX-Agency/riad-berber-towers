@@ -40,7 +40,10 @@
     },
     "intro": {
       "label": "La casa",
-      "text": "Riad Berber Towers se alza tres plantas sobre el pueblo, construida con el oficio del Alto Atlas: paredes de tadelakt, suelos de zellige y techos de madera tallados a mano. El sendero del Toubkal empieza en nuestra puerta.",
+      "title": "Una casa inspirada en el Alto Atlas",
+      "text": "Con tres plantas en el corazón de Imlil, Riad Berber Towers celebra el rico patrimonio arquitectónico y la artesanía del Alto Atlas. Las paredes de tadelakt tradicional, los azulejos de zellige finamente elaborados y los techos de madera tallados a mano crean un ambiente donde el arte marroquí se encuentra con el confort de la montaña.",
+      "text2": "Diseñado para reflejar el espíritu de los pueblos bereberes de los alrededores, nuestro riad ofrece un refugio tranquilo, con bonitas vistas a la montaña y un ambiente cálido y auténtico.",
+      "text3": "A pocos pasos de los senderos de montaña, Riad Berber Towers es un punto de partida ideal para descubrir Imlil, explorar el Alto Atlas y vivir el camino hacia el monte Toubkal.",
       "facts": {
         "altitude": {
           "value": "1.740 m",
@@ -68,8 +71,9 @@
       "stages": {
         "ground": {
           "label": "Planta baja",
-          "title": "La planta de la fuente",
-          "text": "La recepción, el salón alrededor de la fuente de zellige y dos habitaciones abiertas al jardín y al pueblo."
+          "eyebrow": "La planta de la fuente",
+          "title": "Una cálida bienvenida en el corazón del riad",
+          "text": "La planta baja te recibe con nuestra recepción y un encantador salón tradicional en torno a una bonita fuente de zellige. Dos acogedoras habitaciones completan esta planta, ambas con vistas al jardín y al pueblo, creando una serena conexión entre el confort del riad y el encanto de Imlil."
         },
         "first": {
           "label": "Primera planta",
@@ -193,9 +197,11 @@
     "home": "Volver al inicio"
   },
   "rooms": {
-    "eyebrow": "Siete habitaciones · desayuno incluido",
-    "title": "Habitaciones y suites",
-    "intro": "Siete habitaciones en tres plantas, todas hechas a mano con tadelakt, zellige y madera tallada. Cada noche incluye el desayuno en la terraza, suelo radiante y Wi-Fi.",
+    "eyebrow": "Siete habitaciones únicas · desayuno incluido",
+    "title": "Habitaciones y Suites",
+    "intro": "Descubre siete habitaciones y suites de diseño único, creadas con esmero en tres plantas. Cada espacio refleja la belleza de la artesanía marroquí tradicional y combina tadelakt acabado a mano, intrincados azulejos de zellige y madera bellamente tallada.",
+    "introMorning": "Despierta con el aire fresco de la montaña y disfruta de un delicioso desayuno, con impresionantes vistas al Alto Atlas a tu alrededor.",
+    "introIncluded": "Cada estancia incluye desayuno, suelo radiante y Wi-Fi gratuito: confort, calidez y un refugio de paz en el corazón de Imlil.",
     "all": "Todas",
     "floor": {
       "0": "Planta baja",

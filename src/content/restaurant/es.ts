@@ -5,9 +5,9 @@ const es: RestaurantCopy = {
     title: "Restaurante: cena marroquí y bereber en Imlil",
     description: "Cena tradicional marroquí y bereber en Riad Berber Towers, en el centro de Imlil: sopa y ensaladas, tajín o cuscús, fruta y té de menta. De 18:00 a 21:00, pedido antes de las 14:00.",
   },
-  label: "Restaurante",
-  title: "Cena en el riad",
-  lead: "Cocina tradicional marroquí y bereber, preparada en nuestra cocina y servida en tu mesa. Un sabor de Marruecos en el corazón del Atlas.",
+  label: "Cena en el riad",
+  title: "El sabor de Marruecos en el corazón del Atlas",
+  lead: ["Descubre los sabores de la cocina tradicional marroquí y bereber, preparada con cariño en nuestra propia cocina con productos locales y recetas tradicionales.","Disfruta de una cena casera recién hecha, servida en tu mesa en el ambiente cálido y acogedor de Riad Berber Towers.","Desde auténticos tajines marroquíes hasta especialidades de temporada, cada comida es una invitación a vivir las tradiciones culinarias y la hospitalidad del Alto Atlas."],
   price: { per: "por persona", what: "Menú de cena: entrante, plato principal y postre" },
   card: { title: "Menú", subtitle: "Cocina tradicional marroquí y bereber", footer: "Riad Berber Towers · Imlil · Marruecos" },
   starters: {

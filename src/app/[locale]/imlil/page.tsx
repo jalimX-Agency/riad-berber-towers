@@ -40,11 +40,11 @@ export default async function ImlilGuidePage({ params }: Props) {
   const summit = pexels(GUIDE_PHOTOS.places.toubkal);
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(g.getting.whatsappMessage)}`;
   const tocLabel: Record<(typeof SECTIONS)[number], string> = {
-    village: g.about.label,
+    village: g.about.short,
     when: g.when.label,
-    getting: g.getting.label,
+    getting: g.getting.short,
     around: g.around.label,
-    toubkal: g.toubkal.label,
+    toubkal: g.toubkal.short,
     practical: g.practical.label,
   };
 
@@ -66,8 +66,12 @@ export default async function ImlilGuidePage({ params }: Props) {
       <section className="container-site grid gap-8 pb-10 pt-8 md:pt-12 lg:grid-cols-12 lg:items-end lg:gap-10">
         <div className="grid gap-5 lg:col-span-6">
           <p className="label">{g.hero.label}</p>
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl">{g.hero.title}</h1>
-          <p className="max-w-[54ch] text-[17px] text-muted">{g.hero.lead}</p>
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl">{g.hero.title}</h1>
+          <div className="grid max-w-[54ch] gap-3 text-muted">
+            {g.hero.lead.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
         </div>
         <div className="relative aspect-[4/5] overflow-hidden rounded-card sm:aspect-[4/3] lg:col-span-6 lg:aspect-[4/5]">
           <Image src={hero.src} alt={g.hero.alt} fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
@@ -94,8 +98,8 @@ export default async function ImlilGuidePage({ params }: Props) {
       </section>
 
       {/* 2 · The village */}
-      <section id="village" className="container-site grid scroll-mt-24 gap-10 border-t border-rule py-16 md:grid-cols-12 md:items-center lg:py-24">
-        <div className="relative aspect-[3/2] overflow-hidden rounded-card md:col-span-6">
+      <section id="village" className="container-site grid scroll-mt-24 gap-10 border-t border-rule py-16 md:grid-cols-12 md:items-start lg:py-24">
+        <div className="relative aspect-[3/2] overflow-hidden rounded-card md:sticky md:top-28 md:col-span-6 md:aspect-[4/5]">
           <Image src={village.src} alt={g.about.alt} fill sizes="(min-width: 768px) 50vw, 100vw" className="reveal-clip object-cover" />
         </div>
         <div className="grid gap-5 md:col-span-6">
@@ -158,8 +162,13 @@ export default async function ImlilGuidePage({ params }: Props) {
           </ol>
         </div>
         <div className="grid content-start gap-5 rounded-card bg-ink p-6 text-snow sm:p-10 lg:col-span-6">
-          <p className="text-snow/80">{g.getting.note}</p>
-          <p className="border-t border-snow/15 pt-4 text-snow/80">{g.transfer}</p>
+          {g.getting.paras.map((p) => (
+            <p key={p} className="text-snow/80">{p}</p>
+          ))}
+          <h3 className="border-t border-snow/15 pt-5 text-2xl">{g.getting.transfers.title}</h3>
+          {g.getting.transfers.paras.map((p) => (
+            <p key={p} className="text-snow/80">{p}</p>
+          ))}
           <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-primary w-fit bg-snow text-ink hover:bg-ochre">
             <WhatsAppIcon className="h-4 w-4" />
             {g.getting.whatsapp}
@@ -205,16 +214,22 @@ export default async function ImlilGuidePage({ params }: Props) {
 
       {/* 6 · Toubkal */}
       <section id="toubkal" className="scroll-mt-24 bg-walnut py-16 text-snow lg:py-24">
-        <div className="container-site grid gap-10 md:grid-cols-12 md:items-center">
+        <div className="container-site grid gap-10 md:grid-cols-12 md:items-start">
           <div className="grid gap-5 md:col-span-7">
             <p className="label text-ochre">{g.toubkal.label}</p>
             <h2 className="text-4xl lg:text-5xl">{g.toubkal.title}</h2>
             {g.toubkal.paras.map((p) => (
               <p key={p.slice(0, 32)} className="text-snow/80">{p}</p>
             ))}
+            <h3 className="pt-3 text-2xl">{g.toubkal.acclimatise.title}</h3>
+            <p className="text-snow/80">{g.toubkal.acclimatise.text}</p>
+            <h3 className="pt-3 text-2xl">{g.partner.title}</h3>
+            {g.partner.paras.map((p) => (
+              <p key={p} className="text-snow/80">{p}</p>
+            ))}
             <p className="text-snow/80">
-              {g.partner.text}{" "}
-              <a href={site.partner.url} target="_blank" rel="noopener" className="font-medium text-ochre hover:underline">{g.partner.cta}</a>
+              {g.partner.cta}{" "}
+              <a href={site.partner.url} target="_blank" rel="noopener" className="font-medium text-ochre hover:underline" dir="ltr">www.toubkal-peaks.com</a>
             </p>
             <dl className="grid grid-cols-3 gap-4 border-t border-snow/20 pt-5">
               {g.toubkal.facts.map((f) => (
@@ -225,7 +240,7 @@ export default async function ImlilGuidePage({ params }: Props) {
               ))}
             </dl>
           </div>
-          <div className="relative aspect-[3/4] overflow-hidden rounded-card md:col-span-5">
+          <div className="relative aspect-[3/4] overflow-hidden rounded-card md:sticky md:top-28 md:col-span-5">
             <Image src={summit.src} alt={g.around.places.toubkal.name} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
           </div>
         </div>

@@ -8,8 +8,8 @@ const en: GuideCopy = {
   },
   hero: {
     label: "Imlil guide",
-    title: "Imlil, at the foot of Toubkal",
-    lead: "A mountain village of walnut trees, terraced fields and mule paths, 64 km from Marrakech and the starting point for North Africa’s highest peak. This is the valley we live in, and what we tell our guests about it.",
+    title: "Imlil, at the foot of Mount Toubkal",
+    lead: ["Nestled in the heart of the High Atlas Mountains, approximately 64 km from Marrakech, Imlil is a traditional mountain village surrounded by walnut groves, terraced fields, traditional Berber settlements and winding mule paths.","Situated at the gateway to Mount Toubkal, the highest peak in North Africa, Imlil is the ideal starting point for discovering the spectacular landscapes, mountain trails and rich cultural heritage of the High Atlas.","This is more than just the place we call home. It is the valley we know, the mountains we explore and the local way of life we are proud to share with our guests."],
     alt: "The Imlil valley in autumn, with golden poplars, green fields and the snowy Atlas behind",
   },
   facts: [
@@ -20,13 +20,10 @@ const en: GuideCopy = {
   ],
   toc: "In this guide",
   about: {
-    label: "The village",
-    title: "A Berber valley in the High Atlas",
-    paras: [
-      "Imlil sits at the head of the Aït Mizane valley, where the road from Marrakech ends and the mule tracks begin. Around it, Amazigh (Berber) hamlets of stone and earth houses climb the slopes above terraces of walnut, apple and cherry trees, watered by channels that families have kept for generations.",
-      "The language of the valley is Tashelhit, the Amazigh language of the High Atlas, alongside Arabic; French and English are spoken by most people who work with visitors. Life still follows the seasons: the orchards blossom in spring, the walnuts are harvested in autumn, and mules carry what the roads cannot.",
-      "The village is the gateway to Toubkal National Park and the main base for climbing Jebel Toubkal. But you do not need to climb a summit to love it: short walks lead in every direction to villages, passes and waterfalls, and the evenings are quiet under a sky full of stars.",
-    ],
+    label: "A Berber valley in the High Atlas",
+    short: "The village",
+    title: "Discover the traditions, landscapes and timeless charm of Imlil",
+    paras: ["Nestled at the head of the Aït Mizane Valley, Imlil is a traditional Amazigh (Berber) mountain village where the road from Marrakech gives way to ancient mule tracks and winding mountain paths. Surrounded by dramatic peaks, stone-built hamlets and fertile terraces, the valley offers a glimpse into the authentic way of life of the High Atlas.","Across the hillsides, traditional villages blend harmoniously into the landscape, overlooking orchards of walnut, apple and cherry trees. Fed by ancient irrigation channels maintained by local families, these terraces reflect generations of agricultural knowledge and a deep connection with the land.","Tashelhit, the Amazigh language of the High Atlas, is widely spoken throughout the valley, alongside Arabic. French and English are also spoken by many people working in tourism and hospitality, making visitors feel welcome and at home.","Life in Imlil follows the rhythm of the seasons. Spring brings blossoms to the orchards, autumn marks the walnut harvest, and mules continue to play an essential role in daily village life, carrying supplies along paths where vehicles cannot reach.","Today, Imlil is best known as the gateway to Toubkal National Park and the starting point for journeys towards Mount Toubkal, the highest mountain in North Africa. Yet the valley has much more to offer than mountain climbing. Scenic walking trails lead to traditional villages, mountain passes, waterfalls and breathtaking viewpoints, while peaceful evenings reveal the beauty of the Atlas beneath a sky filled with stars.","Whether you come for adventure, nature, culture or simply a change of pace, Imlil invites you to slow down, explore and experience the authentic spirit of the High Atlas."],
     alt: "A High Atlas village on its slope above autumn-coloured trees, with hikers and a mule on the trail",
   },
   when: {
@@ -42,14 +39,17 @@ const en: GuideCopy = {
     },
   },
   getting: {
-    label: "Getting here",
-    title: "From Marrakech to Imlil",
+    label: "Getting to Imlil",
+    short: "Getting here",
+    title: "Your journey to the heart of the High Atlas",
     steps: [
       { name: "Marrakech", meta: "0 km", text: "Leave the city south on the road through Tahannaout towards Asni." },
       { name: "Asni", meta: "47 km", text: "The market town of the valley, with its weekly souk. The road starts to climb." },
       { name: "Imlil", meta: "64 km · about 1 h 30", text: "The road ends in the village centre, a few steps from our door." },
     ],
-    note: "By car the drive takes about an hour and a half. Grand taxis leave from Marrakech for Asni or directly for Imlil, shared or private; from Asni, shared taxis and minibuses cover the last 17 km. Prices vary, so agree on the fare before you leave.",
+    paras: ["Located approximately 64 km from Marrakech, Imlil can be reached in around 1 hour and 30 minutes by car, following a scenic mountain road through the foothills of the High Atlas.","For independent travellers, grand taxis depart from Marrakech towards Asni and, depending on availability, directly to Imlil. From Asni, shared taxis and local minibuses provide transport for the final 17 km to the village. Fares may vary, so we recommend agreeing on the price before departure."],
+    transfers: {"title":"Private transfers","paras":["For a more comfortable and convenient journey, Riad Berber Towers can arrange a private transfer directly from Marrakech Menara Airport, your hotel or your riad to Imlil.","Travelling from another destination in Morocco? We can also arrange private transfers from other cities upon request.","Sit back, enjoy the beautiful mountain scenery and let us take care of your journey to the Atlas."]},
+    
     whatsapp: "Ask us for directions",
     whatsappMessage: "Hello, I would like directions to Riad Berber Towers in Imlil.",
   },
@@ -68,21 +68,19 @@ const en: GuideCopy = {
     },
   },
   toubkal: {
-    label: "Climbing Toubkal",
-    title: "The summit of North Africa",
-    paras: [
-      "Jebel Toubkal (4,167 m) is a non-technical climb in summer but a real mountain: the ascent usually takes two days from Imlil, through Aroumd and Sidi Chamharouch to the refuge at about 3,207 m, then the summit at dawn and the long descent back to the village.",
-      "Since 2019 a certified mountain guide is required to climb Toubkal. Guides can be booked in Imlil, and we are happy to advise you. From December to April the upper slopes are under snow and ice, and crampons, an ice axe and experience are needed.",
-      "Give yourself time to acclimatise: a night or two in Imlil and a day walk first make the summit much more enjoyable.",
-    ],
+    label: "Climbing Mount Toubkal",
+    short: "Climbing Toubkal",
+    title: "Reach the summit of North Africa",
+    paras: ["Standing at 4,167 metres, Mount Toubkal is the highest peak in North Africa and one of the most rewarding mountain adventures in Morocco. Located in the heart of the High Atlas, its summit offers spectacular panoramic views across the surrounding mountain ranges.","The classic ascent usually takes two days, starting from Imlil and passing through the traditional village of Aroumd and the sacred site of Sidi Chamharouch before reaching the mountain refuge at approximately 3,207 metres. An early morning departure leads to the summit, followed by a long descent back towards Imlil.","Although the summer ascent does not normally require technical climbing skills, Mount Toubkal remains a serious high-altitude mountain experience. A certified local mountain guide is required, and good physical preparation, appropriate equipment and awareness of mountain conditions are essential.","From December to April, snow and ice generally cover the upper slopes. Winter ascents require additional equipment, including crampons and an ice axe, together with the appropriate experience and guidance."],
+    acclimatise: {"title":"Take time to acclimatise","text":"We recommend spending one or two nights in Imlil before attempting the summit. A gentle acclimatisation walk through the surrounding villages and mountain trails is an excellent way to prepare your body, discover the valley and enjoy the experience at a more relaxed pace."},
     facts: [
       { value: "2 days", label: "Classic ascent from Imlil" },
       { value: "3,207 m", label: "Refuge below the summit" },
       { value: "Guide", label: "Required since 2019" },
     ],
   },
-  partner: {"text":"Our sister agency Toubkal Peaks organises the Toubkal ascent with certified local guides, from Imlil.","cta":"Toubkal treks on toubkal-peaks.com"},
-  transfer: "We also offer a private transfer from Marrakech (airport, hotel or riad) to the house; from other cities, contact us.",
+  partner: {"title":"Your Toubkal adventure","paras":["Our sister company, Toubkal Peaks Travel, specialises in private Mount Toubkal treks and High Atlas mountain adventures, accompanied by experienced, certified local guides.","Based in Imlil, the team can organise your entire experience, including mountain guides, accommodation, meals, transport and trekking arrangements."],"cta":"Discover our Mount Toubkal trekking programmes at:"},
+  
   practical: {
     label: "Practical tips",
     title: "Good to know before you come",

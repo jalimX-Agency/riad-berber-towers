@@ -24,17 +24,16 @@ export const PLACE_ACTIVITY: Partial<Record<Place, string>> = { chamharouch: "si
 
 export type GuideCopy = {
   meta: { title: string; description: string };
-  hero: { label: string; title: string; lead: string; alt: string };
+  hero: { label: string; title: string; lead: string[]; alt: string };
   facts: { value: string; label: string }[];
   toc: string;
-  about: { label: string; title: string; paras: string[]; alt: string };
+  about: { label: string; short: string; title: string; paras: string[]; alt: string };
   when: { label: string; title: string; lead: string; best: string; seasons: Record<Season, { name: string; months: string; text: string }> };
-  getting: { label: string; title: string; steps: { name: string; meta: string; text: string }[]; note: string; whatsapp: string; whatsappMessage: string };
+  getting: { label: string; short: string; title: string; steps: { name: string; meta: string; text: string }[]; paras: string[]; transfers: { title: string; paras: string[] }; whatsapp: string; whatsappMessage: string };
   around: { label: string; title: string; lead: string; activity: string; places: Record<Place, { name: string; meta: string; text: string }> };
-  toubkal: { label: string; title: string; paras: string[]; facts: { value: string; label: string }[] };
+  toubkal: { label: string; short: string; title: string; paras: string[]; acclimatise: { title: string; text: string }; facts: { value: string; label: string }[] };
   /** Toubkal Peaks, the owner's agency */
-  partner: { text: string; cta: string };
-  transfer: string;
+  partner: { title: string; paras: string[]; cta: string };
   practical: { label: string; title: string; items: { title: string; text: string }[] };
   cta: { title: string; text: string; rooms: string; activities: string };
 };

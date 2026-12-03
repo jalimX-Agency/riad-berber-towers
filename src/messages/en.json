@@ -40,7 +40,10 @@
     },
     "intro": {
       "label": "The house",
-      "text": "Riad Berber Towers rises three floors above the village, built with the craft of the High Atlas: tadelakt walls, zellij floors, wooden ceilings carved by hand. The trail to Toubkal starts at our door.",
+      "title": "A home inspired by the High Atlas",
+      "text": "Rising across three floors in the heart of Imlil, Riad Berber Towers celebrates the rich architectural heritage and craftsmanship of the High Atlas. Traditional tadelakt walls, beautifully crafted zellij tiles and hand-carved wooden ceilings create an atmosphere where Moroccan artistry meets mountain comfort.",
+      "text2": "Designed to reflect the spirit of the surrounding Berber villages, our riad offers a peaceful retreat with beautiful mountain views and a warm, authentic atmosphere.",
+      "text3": "Just steps from the mountain trails, Riad Berber Towers is an ideal starting point for discovering Imlil, exploring the High Atlas and experiencing the journey towards Mount Toubkal.",
       "facts": {
         "altitude": {
           "value": "1,740 m",
@@ -68,8 +71,9 @@
       "stages": {
         "ground": {
           "label": "Ground floor",
-          "title": "The fountain floor",
-          "text": "Reception, the salon around the zellij fountain, and two rooms that open onto the garden and the village."
+          "eyebrow": "The fountain floor",
+          "title": "A warm welcome at the heart of the riad",
+          "text": "The ground floor welcomes you with our reception and a charming traditional salon, centred around a beautiful zellij fountain. Two inviting rooms complete this floor, each opening onto views of the garden and the village, creating a peaceful connection between the comfort of the riad and the charm of Imlil."
         },
         "first": {
           "label": "First floor",
@@ -193,9 +197,11 @@
     "home": "Back to home"
   },
   "rooms": {
-    "eyebrow": "Seven rooms · breakfast included",
-    "title": "Rooms & suites",
-    "intro": "Seven rooms on three floors, each built by hand with tadelakt, zellij and carved wood. Every night includes breakfast on the roof terrace, heated floors and Wi-Fi.",
+    "eyebrow": "Seven unique rooms · breakfast included",
+    "title": "Rooms & Suites",
+    "intro": "Discover seven individually designed rooms and suites, thoughtfully crafted across three floors. Each space reflects the beauty of traditional Moroccan craftsmanship, combining hand-finished tadelakt, intricate zellij tiles and beautifully carved wood.",
+    "introMorning": "Wake up to the fresh mountain air and enjoy a delicious breakfast, surrounded by breathtaking views of the High Atlas Mountains.",
+    "introIncluded": "Every stay includes breakfast, underfloor heating and complimentary Wi-Fi, offering comfort, warmth and a peaceful retreat in the heart of Imlil.",
     "all": "All",
     "floor": {
       "0": "Ground floor",

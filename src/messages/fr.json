@@ -40,7 +40,10 @@
     },
     "intro": {
       "label": "La maison",
-      "text": "Riad Berber Towers s’élève sur trois étages au-dessus du village, bâti avec le savoir-faire du Haut Atlas : murs en tadelakt, sols en zellige, plafonds en bois sculptés à la main. Le sentier du Toubkal part de notre porte.",
+      "title": "Une maison inspirée du Haut Atlas",
+      "text": "Élevé sur trois étages au cœur d’Imlil, le Riad Berber Towers célèbre le riche patrimoine architectural et le savoir-faire du Haut Atlas. Murs en tadelakt traditionnel, zelliges finement travaillés et plafonds en bois sculptés à la main composent une atmosphère où l’art marocain rencontre le confort de la montagne.",
+      "text2": "Pensé à l’image des villages berbères alentour, notre riad offre un refuge paisible, de belles vues sur la montagne et une ambiance chaleureuse et authentique.",
+      "text3": "À quelques pas des sentiers de montagne, le Riad Berber Towers est un point de départ idéal pour découvrir Imlil, explorer le Haut Atlas et vivre la route vers le mont Toubkal.",
       "facts": {
         "altitude": {
           "value": "1 740 m",
@@ -68,8 +71,9 @@
       "stages": {
         "ground": {
           "label": "Rez-de-chaussée",
-          "title": "L’étage de la fontaine",
-          "text": "La réception, le salon autour de la fontaine en zellige, et deux chambres ouvertes sur le jardin et le village."
+          "eyebrow": "L’étage de la fontaine",
+          "title": "Un accueil chaleureux au cœur du riad",
+          "text": "Le rez-de-chaussée vous accueille avec notre réception et un charmant salon traditionnel, autour d’une belle fontaine en zellige. Deux chambres accueillantes complètent cet étage, chacune ouverte sur le jardin et le village : un lien paisible entre le confort du riad et le charme d’Imlil."
         },
         "first": {
           "label": "Premier étage",
@@ -193,9 +197,11 @@
     "home": "Retour à l'accueil"
   },
   "rooms": {
-    "eyebrow": "Sept chambres · petit-déjeuner inclus",
-    "title": "Chambres & suites",
-    "intro": "Sept chambres sur trois étages, toutes faites main avec tadelakt, zellige et bois sculpté. Chaque nuit comprend le petit-déjeuner sur la terrasse, le sol chauffant et le Wi-Fi.",
+    "eyebrow": "Sept chambres uniques · petit-déjeuner inclus",
+    "title": "Chambres & Suites",
+    "intro": "Découvrez sept chambres et suites au décor unique, aménagées avec soin sur trois étages. Chaque espace reflète la beauté de l’artisanat marocain traditionnel et associe le tadelakt fini à la main, les zelliges finement travaillés et le bois joliment sculpté.",
+    "introMorning": "Réveillez-vous à l’air pur de la montagne et savourez un délicieux petit-déjeuner, entouré de vues à couper le souffle sur le Haut Atlas.",
+    "introIncluded": "Chaque séjour comprend le petit-déjeuner, le chauffage au sol et le Wi-Fi gratuit : confort, chaleur et tranquillité au cœur d’Imlil.",
     "all": "Toutes",
     "floor": {
       "0": "Rez-de-chaussée",

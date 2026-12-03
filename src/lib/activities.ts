@@ -55,7 +55,7 @@ type Fact = "duration" | "distance" | "highest" | "gain" | "difficulty" | "depar
 
 export type ActivitiesCopy = {
   meta: { title: string; description: string };
-  hero: { label: string; title: string; lead: string; alt: string; jumpCooking: string; jumpOutings: string };
+  hero: { label: string; title: string; lead: string[]; alt: string; jumpCooking: string; jumpOutings: string };
   perPerson: string;
   book: string;
   whatsappMessage: string; // {activity}

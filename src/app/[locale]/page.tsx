@@ -40,6 +40,7 @@ export default async function HomePage({ params }: PageProps) {
     id: s.id,
     num: s.num,
     label: t(`climb.stages.${s.id}.label`),
+    eyebrow: s.id === "ground" ? t("climb.stages.ground.eyebrow") : undefined,
     title: t(`climb.stages.${s.id}.title`),
     text: t(`climb.stages.${s.id}.text`),
     photo: homeMedia.climb[s.id],
@@ -84,9 +85,10 @@ export default async function HomePage({ params }: PageProps) {
       <section className="container-site grid gap-10 border-t border-rule py-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-20 lg:py-24">
         <div className="grid content-start gap-5">
           <p className="label">{t("intro.label")}</p>
-          <p className="font-display text-[1.75rem] leading-[1.25] lg:text-[2.6rem] [html[dir=rtl]_&]:font-arabic [html[dir=rtl]_&]:text-2xl [html[dir=rtl]_&]:leading-[1.8] lg:[html[dir=rtl]_&]:text-3xl">
-            {t("intro.text")}
-          </p>
+          <h2 className="text-4xl lg:text-6xl">{t("intro.title")}</h2>
+          <p className="text-[17px] text-muted">{t("intro.text")}</p>
+          <p className="text-muted">{t("intro.text2")}</p>
+          <p className="text-muted">{t("intro.text3")}</p>
         </div>
         <dl className="grid grid-cols-2 gap-x-6 gap-y-8 self-end">
           {(["altitude", "marrakech", "toubkal", "rooms"] as const).map((k) => (

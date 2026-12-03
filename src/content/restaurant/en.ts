@@ -5,9 +5,9 @@ const en: RestaurantCopy = {
     title: "Restaurant: Moroccan and Berber dinner in Imlil",
     description: "Traditional Moroccan and Berber dinner at Riad Berber Towers in the centre of Imlil: soup and salads, tagine or couscous, fruit and mint tea. Served 18:00–21:00, order before 14:00.",
   },
-  label: "Restaurant",
-  title: "Dinner at the riad",
-  lead: "Traditional Moroccan and Berber cooking, cooked in our kitchen and served at your table. A taste of Morocco in the heart of the Atlas.",
+  label: "Dinner at the riad",
+  title: "A taste of Morocco in the heart of the Atlas",
+  lead: ["Discover the flavours of traditional Moroccan and Berber cuisine, lovingly prepared in our own kitchen using local ingredients and traditional recipes.","Enjoy a freshly prepared homemade dinner, served at your table in the warm and welcoming atmosphere of Riad Berber Towers.","From authentic Moroccan tagines to seasonal specialities, every meal is an invitation to experience the culinary traditions and hospitality of the High Atlas."],
   price: { per: "per person", what: "Set dinner: starter, main course and dessert" },
   card: { title: "Menu", subtitle: "Traditional Moroccan & Berber cuisine", footer: "Riad Berber Towers · Imlil · Morocco" },
   starters: {

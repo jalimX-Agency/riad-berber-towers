@@ -9,8 +9,9 @@ const fr: PagesCopy = {
     },
     label: "Notre histoire",
     title: ["Une maison de montagne", "faite à la main"],
-    lead: "Trois étages de tadelakt, de zellige de Fès et de bois sculpté, au bout de la route de Marrakech. Plutôt que de vous la décrire, voici à quoi ressemble une journée ici.",
-    facts: ["Imlil · 1 740 m","Terrain acquis en 2014","Ouvert en 2025","7 chambres, chacune avec sa salle de bain"],
+    subtitle: "Un lieu façonné par la tradition, l’artisanat et l’esprit de l’Atlas",
+    lead: ["Au bout de la route de montagne venant de Marrakech, au cœur d’Imlil, le Riad Berber Towers est une maison inspirée par la beauté et les traditions du Haut Atlas.","Sur trois étages, le riad réunit l’art intemporel de l’artisanat marocain traditionnel : murs en tadelakt finis à la main, zelliges fassis finement travaillés et détails en bois joliment sculptés.","Créé avec soin et inspiré par le patrimoine berbère alentour, chaque recoin traduit un lien avec la culture locale, les matériaux naturels et la vie en montagne.","Plutôt que de simplement décrire la maison, nous vous invitons à la découvrir à travers les petits moments qui rendent un séjour ici si particulier."],
+    facts: ["Imlil · 1 740 m d’altitude","2014 · Terrain acquis","2025 · Ouverture du riad","7 chambres · chacune avec salle de bain privée"],
     decade: {"label":"Dix ans de passion","title":"Une décennie de rêves, gravés dans la pierre","text":"Nous avons acheté le terrain en 2014. Il a fallu des années de passion et de travail, avec des matériaux locaux et les mains d’artisans marocains, avant d’ouvrir les portes en 2025 : plâtre tadelakt, zellige fassi, cèdre sculpté et artisanat berbère, pour que chaque hôte vive un vrai morceau de culture marocaine.","from":"Terrain acquis","to":"Portes ouvertes","sign":"L’équipe de Riad Berber Towers"},
     day: {
       label: "Une journée à la maison",
@@ -98,12 +99,12 @@ const fr: PagesCopy = {
       description:
         "WhatsApp, téléphone, e-mail et accès à Riad Berber Towers, au centre d’Imlil, Haut Atlas, Maroc.",
     },
-    label: "Contact",
+    label: "Nous contacter",
     title: "Nous sommes là pour vous aider",
-    lead: "Une question sur une chambre, une activité ou la route d’Imlil ? Écrivez-nous. Le plus rapide est WhatsApp.",
+    lead: ["Que vous ayez une question sur nos chambres, souhaitiez organiser une sortie en montagne ou ayez besoin de conseils pour venir à Imlil, nous sommes toujours ravis de vous lire.","Vous préparez votre séjour au Riad Berber Towers ? Contactez-nous : nous serons heureux de vous aider à organiser votre visite et à profiter pleinement de votre temps dans le Haut Atlas."],
     whatsapp: {
-      title: "WhatsApp",
-      text: "C’est généralement le moyen le plus rapide de nous joindre.",
+      title: "WhatsApp – le moyen le plus simple de nous joindre",
+      text: "Pour la réponse la plus rapide, envoyez-nous un message sur WhatsApp. Vous pouvez aussi nous contacter par e-mail ou par téléphone. Au plaisir de vous accueillir à Imlil.",
       button: "Écrivez-nous sur WhatsApp",
       message: "Bonjour Riad Berber Towers, j’ai une question.",
     },

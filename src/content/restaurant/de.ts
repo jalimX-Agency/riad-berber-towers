@@ -5,9 +5,9 @@ const de: RestaurantCopy = {
     title: "Restaurant: marokkanisches und Berber-Abendessen in Imlil",
     description: "Traditionelles marokkanisches und Berber-Abendessen im Riad Berber Towers im Zentrum von Imlil: Suppe und Salate, Tajine oder Couscous, Obst und Minztee. 18:00–21:00 Uhr, Bestellung bis 14:00 Uhr.",
   },
-  label: "Restaurant",
-  title: "Abendessen im Riad",
-  lead: "Traditionelle marokkanische und Berberküche, in unserer Küche zubereitet und an Ihrem Tisch serviert. Ein Geschmack Marokkos im Herzen des Atlas.",
+  label: "Abendessen im Riad",
+  title: "Ein Geschmack Marokkos im Herzen des Atlas",
+  lead: ["Entdecken Sie die Aromen der traditionellen marokkanischen und Berberküche, in unserer eigenen Küche mit Liebe aus regionalen Zutaten und nach überlieferten Rezepten zubereitet.","Genießen Sie ein frisch gekochtes hausgemachtes Abendessen, an Ihrem Tisch serviert in der warmen, einladenden Atmosphäre des Riad Berber Towers.","Von authentischen marokkanischen Tajines bis zu saisonalen Spezialitäten: Jede Mahlzeit lädt ein, die Kochtraditionen und die Gastfreundschaft des Hohen Atlas zu erleben."],
   price: { per: "pro Person", what: "Abendmenü: Vorspeise, Hauptgericht und Dessert" },
   card: { title: "Menü", subtitle: "Traditionelle marokkanische & Berberküche", footer: "Riad Berber Towers · Imlil · Marokko" },
   starters: {

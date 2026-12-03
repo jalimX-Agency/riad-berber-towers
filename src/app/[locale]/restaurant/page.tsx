@@ -77,8 +77,12 @@ export default async function RestaurantPage({ params }: Props) {
       <section className="container-site grid gap-8 pb-14 pt-8 md:pt-12 lg:grid-cols-12 lg:items-end lg:gap-10">
         <div className="grid gap-5 lg:col-span-5">
           <p className="label">{c.label}</p>
-          <h1 className="text-5xl sm:text-6xl lg:text-7xl">{c.title}</h1>
-          <p className="max-w-[48ch] text-[17px] text-muted">{c.lead}</p>
+          <h1 className="text-4xl sm:text-5xl">{c.title}</h1>
+          <div className="grid max-w-[52ch] gap-3 text-muted">
+            {c.lead.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
           <div className="flex items-end gap-4 border-t border-ink/80 pt-5">
             <span className="font-mono text-6xl leading-none tracking-tighter text-earth" dir="ltr">{eur(DINNER_PRICE)}</span>
             <span className="grid pb-1 text-sm">

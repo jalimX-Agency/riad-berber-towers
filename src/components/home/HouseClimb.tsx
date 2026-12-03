@@ -13,6 +13,8 @@ export type ClimbStage = {
   id: string;
   num: string;
   label: string;
+  /** line above the title, when it differs from the floor name */
+  eyebrow?: string;
   title: string;
   text: string;
   photo: Photo;
@@ -74,6 +76,7 @@ export function HouseClimb({ stages, fromLabel, perNight }: Props) {
               <Image src={s.photo.src} alt="" fill sizes="(min-width: 768px) 90vw, 100vw" className="object-cover" />
             </div>
             <div className="grid gap-2">
+              {s.eyebrow && <p className="label">{s.eyebrow}</p>}
               <h3 className="text-3xl">{s.title}</h3>
               <p className="max-w-prose text-muted">{s.text}</p>
             </div>
@@ -123,7 +126,7 @@ export function HouseClimb({ stages, fromLabel, perNight }: Props) {
                 {stage.num}
               </span>
               <div key={`t-${stage.id}`} className="climb-in grid gap-3">
-                <p className="label text-snow/70">{stage.label}</p>
+                <p className="label text-snow/70">{stage.eyebrow ?? stage.label}</p>
                 <h3 className="text-5xl xl:text-6xl">{stage.title}</h3>
                 <p className="max-w-lg text-snow/80">{stage.text}</p>
               </div>

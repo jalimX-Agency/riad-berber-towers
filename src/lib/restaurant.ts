@@ -31,7 +31,7 @@ export type RestaurantCopy = {
   meta: { title: string; description: string };
   label: string;
   title: string;
-  lead: string;
+  lead: string[];
   price: { per: string; what: string };
   card: { title: string; subtitle: string; footer: string };
   starters: { title: string; note: string; option: string; options: string[][] };

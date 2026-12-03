@@ -62,11 +62,16 @@ export default async function StoryPage({ params }: Props) {
           </span>{" "}
           <em className="font-display not-italic text-earth [html[dir=rtl]_&]:font-arabic-display">{s.title[1]}</em>
         </h1>
-        <div className="grid gap-6 border-t border-ink/80 pt-6 md:grid-cols-12">
-          <p className="text-[17px] leading-relaxed text-ink/80 md:col-span-6 md:col-start-7 lg:col-span-5 lg:col-start-8">{s.lead}</p>
-          <ul className="meta flex flex-wrap gap-x-5 gap-y-1 text-granite md:col-span-5 md:row-start-1" dir="ltr">
+        <h2 className="max-w-[28ch] text-3xl lg:text-4xl">{s.subtitle}</h2>
+        <div className="grid gap-6 border-t border-ink/80 pt-6 md:grid-cols-12 md:items-start">
+          <div className="grid gap-3 text-[17px] leading-relaxed text-ink/80 md:col-span-6 md:col-start-7">
+            {s.lead.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
+          <ul className="meta grid content-start text-granite md:col-span-5 md:row-start-1">
             {s.facts.map((f) => (
-              <li key={f}>{f}</li>
+              <li key={f} className="border-b border-rule py-3 uppercase first:pt-0">{f}</li>
             ))}
           </ul>
         </div>
